@@ -52,7 +52,7 @@
 ```
 </details>
 
-也就是所看到的登录页面，但可惜的是它是动态加载的，HTML 里屁都没有，全写在 [JS](#2-umi80c8f8c8js) 里了。所以没法用 BeautifulSoup 解析，但是 Selenium 是没问题的，不过准备从直接从网络请求入手，继续来分析。
+也就是所看到的登录页面，但可惜的是它是动态加载的，HTML 里屁都没有，全写在 [JS](#2-umi80c8f8c8js-get) 里了。所以没法用 BeautifulSoup 解析，但是 Selenium 是没问题的，不过准备从直接从网络请求入手，继续来分析。
 
 ### 2. umi.80c8f8c8.js `GET`
 
@@ -202,7 +202,7 @@
 至此，登录完成，再来捋一下流程：
 
 ```mermaid
-graph LR
+flowchart LR
     A[请求公钥] --> B[使用公钥加密用户密码\n保存相对应的 Cookie]
     B --> C[提交登录请求\n包含用户名、加密后的密码、Cookie]
     C --> D[成功获取 TGT]
