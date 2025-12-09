@@ -20,7 +20,7 @@ Base URL 为 <https://auth.seu.edu.cn/auth/casback/>
 7. `POST` `getChiperKey`：再次获取公钥，用于加密**用户密码和短信验证码**。
 8. `POST` `casLogin`：再次发起登录请求，若成功登录，则结束流程；否则登录失败。
 
-对上述各个请求的细节介绍以及请求、响应示例，请参考 [认证流程请求细节](https://github.com/Golevka2001/SEU-Auth/wiki/details-of-requests.md)。
+对上述各个请求的细节介绍以及请求、响应示例，请参考 [认证流程请求细节](https://github.com/Golevka2001/SEU-Auth/wiki/2%E2%80%90details%E2%80%90of%E2%80%90requests)。
 
 ## 流程图
 
