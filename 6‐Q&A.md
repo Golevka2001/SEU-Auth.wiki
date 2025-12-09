@@ -4,7 +4,7 @@
 
 可以使用 OCR 来处理，另一个库 [SEU-Captcha](https://github.com/Golevka2001/SEU-Captcha) 提供了训练好的模型，还有本地生成训练样本的方法。
 
-自定义 `SEUAuthManager` 的 Captcha 回调即可（在 [此示例](https://github.com/Golevka2001/SEU-Auth/examples/how_to_use_auth_manager_advanced.py) 中有展示，可直接使用）。
+自定义 `SEUAuthManager` 的 Captcha 回调即可（在 [此示例](https://github.com/Golevka2001/SEU-Auth/blob/main/examples/how_to_use_auth_manager_advanced.py) 中有展示，可直接使用）。
 
 ## 自动化处理短信验证码的方法
 
@@ -33,4 +33,4 @@
 
 ## 指纹起什么作用？
 
-见 [指纹相关](https://github.com/Golevka2001/SEU-Auth/wiki/fingerprint.md)。
+见 [指纹相关](https://github.com/Golevka2001/SEU-Auth/wiki/4%E2%80%90fingerprint)。
